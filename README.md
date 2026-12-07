@@ -4,7 +4,7 @@ An interactive 3D museum about identity, built as a final project.
 
 The exhibition has an entrance hall, six triangular unit rooms — **The Human Mind**, **Typologies**, **The Shadow**, **Brain and Mind**, **Social Influences**, and **Religious and Spiritual Self** — and a final triangular room called **Who Am I?**. It contains 16 exhibits in total, with free movement, floor-plan travel, reflection prompts, and choices for visitors.
 
-Each unit room has its own bright colourway with a matching feature wall, a 3D centrepiece (a mannequin head, theatre masks, a shadow figure, a brain, a circle of people holding hands, or a cartoon heart), an "Understanding the Unit" wall panel, and a "How It Relates to Me" wall panel with a private reflection prompt. A long red carpet runs the length of the central gallery. The entrance hall holds a **References** exhibit linking to the six source presentations. The final room holds a 3D question mark and the visitor's own answer to the question of identity.
+Each unit room has its own bright colourway with a matching feature wall, a 3D centrepiece (a mannequin head, theatre masks, a shadow figure, a brain, a circle of people holding hands, or a cartoon heart), an "Understanding the Unit" wall panel, and a "How It Relates to Me" wall panel with a private reflection prompt. A long red carpet runs the length of the central gallery. The entrance hall holds a **References** exhibit linking to the six source presentations. Each room's slanted walls display the project slide pages as full-wall panels. The final room holds a 3D question mark and the visitor's own answer to the question of identity.
 
 ## Live site
 
